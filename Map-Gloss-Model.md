@@ -11,3 +11,17 @@ The first task is to load the dataset file. For information about the dataset fi
     datasets = load_datasets('/home/user/aggregation/src/map_gloss/data/datasets',
                              {'dev1': '/home/user/aggregation/data/dev1',
                              {'dev2': '/home/user/aggregation/data/dev2'})
+
+## Load Models
+
+The second task is to load the model file. For information about the model file refer to [[Files for Configuring Map Gloss|Files for Configuring Map Gloss]]. The function to load the model file, `load_models()`, only has one parameter which is path to the model file. An example is below:
+
+    models = load_models('/home/user/aggregation/src/map_gloss/data/model')
+
+## Call Function to Process Map Gloss
+
+The final component is to call the `process_models()` function. This function takes three parameters. The first and second parameters are `datasets` and `models` which were just prepared above. The third parameter is `out_path` with is the location of where the outputs will be written.
+
+    process_models(datasets, models, '/home/user/map_gloss_out/')
+
+When the model has finished all outputs will be located in `/home/user/map_gloss_out/`.
