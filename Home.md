@@ -1,12 +1,15 @@
 ## Configure Settings
 
 dataset
+
 model
+
 choices
 
 ### Configuration Support
 
-File Path Parsing Notation
+[[File Path Parsing Notation|File Path Parsing Notation]]
+
 Model Parsing Notations
 
 
