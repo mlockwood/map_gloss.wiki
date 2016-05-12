@@ -6,17 +6,20 @@
 
 [[Model Parsing Notations|Model Parsing Notations]]
 
+## Map Gloss
 
+[[Map Gloss Model|Map Gloss Model]]
 
-DOCUMENT:
-vector loading
+[[References|References]]
 
-constants
+## Inference
 
-path setting
+[[Inference Model|Inference Model]]
 
-model calling
+## Evaluation
 
-inference model
+[[Toggle Activation|Toggle Activation]]
+
+[[Gold Standard|Gold Standard]]
 
 
