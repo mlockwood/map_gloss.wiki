@@ -1,26 +1,22 @@
 ## Configure Settings
 
-dataset
-
-model
-
-choices
-
-### Configuration Support
+[[Files for Configuring Map Gloss|Files for Configuring Map Gloss]]
 
 [[File Path Parsing Notation|File Path Parsing Notation]]
 
-Model Parsing Notations
+[[Model Parsing Notations|Model Parsing Notations]]
 
 
 
 DOCUMENT:
-dataset, choices notation and loading
 vector loading
+
 constants
+
 path setting
+
 model calling
-model notation
+
 inference model
 
 
