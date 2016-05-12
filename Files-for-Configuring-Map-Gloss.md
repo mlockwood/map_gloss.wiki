@@ -2,7 +2,7 @@
 
 The dataset file contains all of the datasets that from which the model can pull. Use one dataset file for all combinations of models. The dataset file should not have an extension and is a plain text file. To format a dataset file use `@` and then the name desired for the dataset. This name will appear in all outputs and reports.
 
-All subsequent lines until the next dataset definition with `@` will be treated as language lines. A language line must have the ISO 639-3 code for the language followed be a comma (`,`) then the file path of the data for the language. Convention with map_gloss is to use XIGT (see the project's [[github|https://github.com/xigt/xigt]]) enriched files for data.
+All subsequent lines until the next dataset definition with `@` will be treated as language lines. A language line must have the ISO 639-3 code for the language followed be a comma (`,`) then the file path of the data for the language. Convention with map_gloss is to use Xigt (see Xigt's [[GitHub|https://github.com/xigt/xigt]]) enriched files for data.
 
 ### Dataset Parsing Notation
 
