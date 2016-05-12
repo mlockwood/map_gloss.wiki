@@ -20,7 +20,7 @@ The second task is to load the model file. For information about the model file 
 
 ## Process Map Gloss
 
-The final component is to call the `process_models()` function. This function takes three parameters. The first and second parameters are `datasets` and `models` which were just prepared above. The third parameter is `out_path` with is the location of where the outputs will be written.
+The final component is to call the `process_models()` function. This function takes three parameters. The first and second parameters are `datasets` and `models` which were just prepared above. The third parameter is `out_path` which is the location of where the outputs will be written.
 
     process_models(datasets, models, '/home/user/map_gloss_out/')
 
