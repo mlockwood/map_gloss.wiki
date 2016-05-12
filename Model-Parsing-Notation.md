@@ -6,11 +6,11 @@ Modelling several varying combinations of datasets and model methodologies may b
 
 Each line of the model must have 4 comma separated items. The first is the ID of the model which will be used to notate all outputs and reports from the model. The second is a notation for the datasets to be used for training. The third is either a notation for the datasets to be used for testing or they will have the value <cross> which will indicate to the model to perform leave-one-out-cross-validation. At this time <cross> has been deactivated until further development can occur. The fourth parameter is the model classifiers which contains all models to be used with their perspective weights.
 
-Both the dataset strings and the model classifier strings are delimited with the & symbol. If multiple datasets or classifiers are used they must be delimited with &.
+Both the dataset strings and the model classifier strings are delimited with the `&` symbol. If multiple datasets or classifiers are used they must be delimited with `&`.
 
-Datasets have the addition notation marks of - and !. - delimits language ISO 639-3 codes after the name of the dataset. Proper notation is dataset-ISO-ISO-ISO. Simply leaving the dataset without any languages - delimited will cause all languages to load for the dataset. Including the languages will cause only those listed to be loaded. On the other hand, ! will cause the dataset to load all languages in the dataset except those following the !. The ! can only appear directly after the name of the dataset and precede any language ISO 639-3 codes.
+Datasets have the addition notation marks of `-` and `!`. `-` delimits language ISO 639-3 codes after the name of the dataset. Proper notation is `dataset-ISO-ISO-ISO`. Simply leaving the dataset without any languages `-` delimited will cause all languages to load for the dataset. Including the languages will cause only those listed to be loaded. On the other hand, `!` will cause the dataset to load all languages in the dataset except those following the `!`. The `!` can only appear directly after the name of the dataset and precede any language ISO 639-3 codes.
 
-Each classifier in the model classifier string must have a weight. The notation is to have the name of the classifier then the @ symbol with the weight following between 0.00 and 1.00. The script will check that the summation of the weights for the model classifier string are equal to 1.00.
+Each classifier in the model classifier string must have a weight. The notation is to have the name of the classifier then the `@` symbol with the weight following between 0.00 and 1.00. The script will check that the summation of the weights for the model classifier string are equal to 1.00.
 
 ## Examples
 
