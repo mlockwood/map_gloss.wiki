@@ -1,6 +1,6 @@
 ## Overview
 
-References began as a mapping for comparing unmapped glosses to final mapped glosses. They serve many purposes and are used as a standard for this project. The script `map_gloss/src/gloss/references.py` contains a `Language` class which stores the references in addition to a set of final grams for the language. For a full explanation of references consider reading the thesis paper for this project <https://digital.lib.washington.edu/researchworks/handle/1773/35604>.
+References began as a mapping for comparing unmapped glosses to final mapped glosses. They serve many purposes and are used as a standard for this project. The script `map_gloss/src/gloss/references.py` contains a `Language` class which stores the references in addition to a set of final grams for the language. For a full explanation of references consider reading the thesis paper for this project: <https://digital.lib.washington.edu/researchworks/handle/1773/35604>.
 
 ## Load References
 
