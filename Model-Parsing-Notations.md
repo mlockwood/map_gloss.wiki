@@ -26,4 +26,4 @@ In example (2) the model has an ID of 0x1, will load all languages in datasets d
 
 In example (3) the model has an ID of 0x1, will load all languages in datasets dev1, dev2, and test except dev1's rus (Russian) for training, will load dev1's rus (Russian) for testing, and it will use the TBL classifier only.
 
-Note that these examples use the main classifier that has proven effective for map gloss. Other classifiers are available though.
+Note that these examples use the main classifier (Transformation Based Learning - TBL) that has proven effective for gloss mapping. Other classifiers are available though.
