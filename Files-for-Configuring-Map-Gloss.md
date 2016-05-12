@@ -9,7 +9,7 @@ All subsequent lines until the next dataset definition with `@` will be treated 
 Refer to [[File Path Parsing Notation|File Path Parsing Notation]] for details on how to shorthand writing paths into the dataset file.
 
 ### Dataset Example
-'@DEV1
+@DEV1
 
 ang,{{dev1}}/ang/testsuite-enriched.xml
 
@@ -19,11 +19,12 @@ isl,{{dev1}}/isl/testsuite-enriched.xml
 
 
 @DEV2
+
 bre,{{dev2}}/bre/testsuite-enriched.xml
 
 cym,{{dev2}}/cym/testsuite-enriched.xml
 
-fra,{{dev2}}/fra/testsuite-enriched.xml'
+fra,{{dev2}}/fra/testsuite-enriched.xml
 
 In this example the dataset would produce 2 datasets and 6 languages: (DEV1, ang), (DEV1, hau), (DEV1, isl), (DEV2, bre), (DEV2, cym), and (DEV, fra).
 
@@ -61,11 +62,20 @@ Choices files follow the conventions of the LinGO Grammar Matrix Customization S
 
 
 @DEV1
+
 ang,{{dev1}}/ang/choices.up
+
 hau,{{dev1}}/hau/choices.up
+
 isl,{{dev1}}/isl/choices.up
 
+
 @DEV2
+
 bre,{{dev2}}/bre/choices.up
+
 cym,{{dev2}}/cym/choices.up
+
 fra,{{dev2}}/fra/choices.up
+
+The above example is very similar to the example in the dataset section and would link to the choices files for each of the language's listed here.
