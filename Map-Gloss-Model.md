@@ -25,3 +25,7 @@ The final component is to call the `process_models()` function. This function ta
     process_models(datasets, models, '/home/user/map_gloss_out/')
 
 When the model has finished all outputs will be located in `/home/user/map_gloss_out/`.
+
+## Collecting Outputs
+
+To learn how to view and use outputs consult [[References|References]].
