@@ -12,3 +12,14 @@ There are existing tools from AGG that deal with managing choices files. I spent
 
 ## Machine Learning
 Several months (between late 2016 and midway through 2017) will be spent exploring and considering new algorithmic approaches to the map gloss and inference problems. The two are inherently tied together. Thus far deep learning cluster based approaches are the most appealing because they can smooth away outlier mistakes while considering each individual component. The structure of how map gloss runs models will certainly change.
+
+## Next Steps
+Gold standard annotation for using ODIN data at the type level
+I/O reconsideration (entire pipeline)
+Choices reading/exporting (file to DS, DS to file)
+Test suite
+Conversion to instance level annotation
+
+## Future
+Reconsider feature extraction and management
+Using existing libraries for updated methodology
