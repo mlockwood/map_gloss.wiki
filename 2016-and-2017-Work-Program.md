@@ -15,11 +15,16 @@ Several months (between late 2016 and midway through 2017) will be spent explori
 
 ## Next Steps
 Gold standard annotation for using ODIN data at the type level
+
 I/O reconsideration (entire pipeline)
+
 Choices reading/exporting (file to DS, DS to file)
+
 Test suite
+
 Conversion to instance level annotation
 
 ## Future
 Reconsider feature extraction and management
+
 Using existing libraries for updated methodology
