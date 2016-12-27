@@ -7,24 +7,24 @@ The dataset file provides a shorthand syntax for discovering and loading XIGT an
 This the example `dataset.json` provided for Map Gloss:
 
 ```json
-  [
-    {
-      "find_path_key": "map_gloss",
-      "method": "agg",
-      "name": "dev1",
-      "path": "example/data/dev1"
-    },
-    {
-      "find_path_key": "map_gloss",
-      "method": "agg",
-      "name": "dev2",
-      "path": "example/data/dev2"
-    },
-    {
-      "find_path_key": "map_gloss",
-      "method": "agg",
-      "name": "test",
-      "path": "example/data/test"
-    }
-  ]
+[
+  {
+    "find_path_key": "map_gloss",
+    "method": "agg",
+    "name": "dev1",
+    "path": "example/data/dev1"
+  },
+  {
+    "find_path_key": "map_gloss",
+    "method": "agg",
+    "name": "dev2",
+    "path": "example/data/dev2"
+  },
+  {
+    "find_path_key": "map_gloss",
+    "method": "agg",
+    "name": "test",
+    "path": "example/data/test"
+  }
+]
 ```
