@@ -29,7 +29,7 @@ This the example `dataset.json` provided for Map Gloss:
 ]
 ```
 
-## Attributes for a Dataset
+## Dataset Attributes
 The `dataset.json` file a user creates must be a list at the top level and each dataset is an object with key-value pairs. During processing this gets reconfigured so that the top level is an object where the dataset name is the key and the dataset is the value but the user does not need to be aware of this. Each dataset has potentially up to four attributes that define it. The following explain this so that the user might better understand how to create their `dataset.json` file.
 
 ### Name
