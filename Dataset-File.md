@@ -44,3 +44,5 @@ The method attribute tells Map Gloss which discovery method it will employ.
 For `"agg"` Map Gloss will use the combined result of find_path_key and path to search its subdirectories. Any subdirectory of length less than or equal to 3 will be considered a language for discovery. Then each subdirectory will be explored. Files with `"testsuite-enriched.xml"` will be extracted as XIGT and files with `"choices.up"` will be extracted as choices.
 
 For `"odin"` Map Gloss will use the combined result of find_path_key and path to search for XML files. Any XML file it finds will be considered a XIGT file and the name of the file excluding the .xml will be considered the ISO 639-3 name of the language.
+
+In the example only the `"agg"` option was shown; `"odin"` datasets would look similar except their file discovery strategy would be different.
