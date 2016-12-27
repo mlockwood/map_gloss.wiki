@@ -41,5 +41,5 @@ Sometimes a user may want to further specify to include or exclude only certain 
 
 Optionally, the user may set `"train"` equal to `none`. Map Gloss will then load the AGGREGATION files Map Gloss has already processed including their gold standard and use these files for training. 
 
-# Classifiers
+### Classifiers
 Classifiers are defined by an object where the key is the classifier name and the value is the weight of the classifier. The sum of the classifier weights must exactly equal 1.0. However due to the current methodology only TBL is allowed so all classifiers should assign TBL a weight of 1.0 as in the examples.
