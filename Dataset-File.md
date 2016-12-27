@@ -6,6 +6,7 @@ The dataset file provides a shorthand syntax for discovering and loading XIGT an
 
 This the example `dataset.json` provided for Map Gloss:
 
+```json
   [
     {
       "find_path_key": "map_gloss",
@@ -26,3 +27,4 @@ This the example `dataset.json` provided for Map Gloss:
       "path": "example/data/test"
     }
   ]
+```
